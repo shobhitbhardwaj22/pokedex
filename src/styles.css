@@ -1,0 +1,349 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top left, #2a2c4b 0%, #0b1028 45%, #070a16 100%);
+  color: #f5f7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at top left, rgba(86, 146, 255, 0.18), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(244, 129, 96, 0.17), transparent 24%),
+    linear-gradient(180deg, #10142c 0%, #080a14 100%);
+  overflow-x: hidden;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.page-grid {
+  display: grid;
+  gap: 2rem;
+  padding: 2.5rem;
+}
+
+.hero-panel {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-copy {
+  max-width: 920px;
+  padding: 2rem 2.5rem;
+  border-radius: 32px;
+  background: rgba(20, 25, 60, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 35px 120px rgba(12, 17, 44, 0.35);
+}
+
+.eyebrow {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: rgba(37, 114, 255, 0.14);
+  color: #a7c2ff;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 4vw, 4.25rem);
+  line-height: 1.02;
+}
+
+.hero-copy p {
+  margin: 1.25rem 0 0;
+  max-width: 760px;
+  color: #d7e0ff;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.6rem;
+}
+
+.pokemon-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 280px;
+  padding: 1.4rem;
+  border-radius: 26px;
+  text-decoration: none;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(106, 118, 255, 0.38);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.pokemon-card-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pokemon-rank {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #bcc8ff;
+}
+
+.pokemon-thumb {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.pokemon-card-body h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  text-transform: capitalize;
+}
+
+.type-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.type-pill {
+  padding: 0.6rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.type-normal { background: #a8a77a; }
+.type-fire { background: #ee8130; }
+.type-water { background: #6390f0; }
+.type-electric { background: #f7d02c; }
+.type-grass { background: #7ac74c; }
+.type-ice { background: #96d9d6; }
+.type-fighting { background: #c22e28; }
+.type-poison { background: #a33ea1; }
+.type-ground { background: #e2bf65; }
+.type-flying { background: #a98ff3; }
+.type-psychic { background: #f95587; }
+.type-bug { background: #a6b91a; }
+.type-rock { background: #b6a136; }
+.type-ghost { background: #735797; }
+.type-dragon { background: #6f35fc; }
+.type-dark { background: #705746; }
+.type-steel { background: #b7b7ce; }
+.type-fairy { background: #d685ad; }
+
+.glass-card {
+  background: rgba(18, 25, 55, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.status-message {
+  padding: 1.5rem;
+  text-align: center;
+  color: #d8dbe8;
+  font-size: 1.05rem;
+}
+
+.status-message.error {
+  color: #ff9a9a;
+}
+
+.detail-page {
+  padding: 2rem 2.5rem 3rem;
+  display: grid;
+  gap: 2rem;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.6rem 2rem;
+}
+
+.back-button,
+.title-link {
+  color: inherit;
+}
+
+.back-button {
+  padding: 0.9rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.title-link h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+  text-transform: capitalize;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 0.35rem;
+  color: #9aa5ff;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.6rem;
+}
+
+.detail-card {
+  padding: 1.8rem;
+  border-radius: 28px;
+}
+
+.highlight-card {
+  grid-column: span 5;
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+  text-align: center;
+}
+
+.detail-main-image {
+  width: min(100%, 320px);
+}
+
+.detail-info {
+  width: 100%;
+}
+
+.stat-block {
+  margin-top: 1.2rem;
+  display: grid;
+  gap: 0.85rem;
+  color: #e3e9ff;
+  font-size: 0.97rem;
+}
+
+.detail-card h2 {
+  margin-top: 0;
+  color: #e7ebff;
+}
+
+.ability-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0 1.6rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ability-list li {
+  padding: 0.95rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.stat-grid {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.95rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.image-gallery {
+  grid-column: span 7;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.gallery-item {
+  padding: 1rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.gallery-item span {
+  display: block;
+  margin-top: 0.85rem;
+  color: #bfc9ff;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 960px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-card,
+  .image-gallery {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-grid,
+  .detail-page {
+    padding: 1.5rem 1.25rem 2rem;
+  }
+
+  .pokemon-card {
+    padding: 1.2rem;
+  }
+
+  .hero-copy {
+    padding: 1.6rem 1.8rem;
+  }
+}
